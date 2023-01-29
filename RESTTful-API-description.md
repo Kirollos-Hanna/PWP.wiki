@@ -123,9 +123,11 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+A client that could use the E-commerce API is an e-commerce website. The website would provide users with the ability to browse products, view product details, read reviews, add items to a shopping cart, and complete purchases. The website would use the E-commerce API to retrieve information about products, categories, reviews and users, and to create, update, and delete products, categories, reviews and users.
 
+For example, when a user navigates to the website, the website would use the E-commerce API to retrieve a list of products and categories to display on the home screen. The user could then browse through the products and select one to view more details. The application would use the E-commerce API to retrieve the details of the selected product, including its images, description, pricing information, and reviews. The user can read reviews written by other customers to get a sense of the product quality. The user could then add the product to their shopping cart and complete the purchase using the E-commerce API.
 
+On the other hand, one service that could use the E-commerce API is a recommendation service. The service would analyze user behavior and purchase history and use this information to provide personalized product recommendations to users. The service would use the E-commerce API to retrieve information about products and users and to update user information.
 
 ## Related work
 <details>
