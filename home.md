@@ -1,9 +1,9 @@
-|**Programmable Web Project** <br/>   *Spring 2023*||
-|:--------------------------------------: |:----| 
-|**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+| **Programmable Web Project** <br/> _Spring 2023_ |                 |
+| :----------------------------------------------: | :-------------- |
+|                 **Group Number**                 |                 |
+|                **Project title**                 | E-Commerce API  |
+|                  Author 1 name                   | Samuli Koponen  |
+|                  Author 2 name                   | Petri Kiviniemi |
+|                  Author 3 name                   | Mimmi Kähkönen  |
+|                  Author 4 name                   | Kirollos Hanna  |
+|                 Evaluation mode                  |                 |
