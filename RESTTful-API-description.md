@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+This E-commerce API is designed to be a part of a larger e-commerce platform that provides the functionality for an online store. The API sits at the core of the platform and exposes the main functionality for managing and retrieving information about products, reviews, categories and users.
+
+Products can be viewed by any user but only admin users can add, update or delete products. Categories can include multiple products and they can also only be manipulated by admin users. Also, products can include mutliple reviews for said product. Any registered user can create a review for a product but they can only update or delete their own reviews.
 
 ---
 
