@@ -147,9 +147,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-Example API: [Fake Store API](https://fakeapi.platzi.com/en/rest/introduction)
-Type: CRUD REST
-Example Client: [Client](https://taupe-licorice-d2417e.netlify.app/products)
+- Example API: [Fake Store API](https://fakeapi.platzi.com/en/rest/introduction)
+- Type: CRUD REST
+- Example Client: [Client](https://taupe-licorice-d2417e.netlify.app/products)
 
 This selection is best for the type of API we want to build since CRUD related functionality is essential for e-commerce clients.
 
