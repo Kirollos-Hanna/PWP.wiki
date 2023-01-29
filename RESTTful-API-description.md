@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 This E-commerce API is designed to be a part of a larger e-commerce platform that provides the functionality for an online store. The API sits at the core of the platform and exposes the main functionality for managing and retrieving information about products, reviews, categories and users.
 
-Products can be viewed by any user but only admin users can add, update or delete products. Categories can include multiple products and they can also only be manipulated by admin users. Also, products can include mutliple reviews for said product. Any registered user can create a review for a product but they can only update or delete their own reviews.
+Products can be viewed by any user but only users with the role of a seller can add, update or delete their own products. Categories can include multiple products and they can also only be manipulated by admin users. Also, products can include mutliple reviews for said product. Any registered user can create a review for a product but they can only update or delete their own reviews.
 
 ---
 
@@ -91,7 +91,21 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The main concepts of the E-commerce API are products, reviews, categories, and users.
+
+Products are the main focus of the API, representing the items that are being sold on the e-commerce platform. Each product has an ID, a name, images, reviews, a category, a rating, a price, and a description. The images and description fields provide additional information about the product that can be used to display it on a website or in an application.
+
+Reviews are used to gauge the quality of a product. A review has an ID, product ID, rating and a description. Each product can have multiple reviews.
+
+Categories are used to group products together. Each category has an ID, a name and an image. Products can be associated with multiple categories, allowing users to browse and filter products by category.
+
+Users are the individuals who interact with the e-commerce platform. Each user has an ID, a name, password, email, role and avatar. The role field defines the user's level of access to the API's resources, while the avatar field is used to store a user's profile picture.
+
+The relation between products and categories is many to many as one product can belong to multiple categories and one category can contain multiple products. The relation between products and reviews is one to many where one product can have multiple reviews but a review can only belong to one product. On the other hand, the relation between users and products is many to one, where a user can have multiple products but a product can only have one user. And the relation between users and reviews is also one to many since a user can have multiple reviews but a review can only belong to one user.
+
+### Diagram
+
+![E-commerce API Diagram](./E-commerce_api_diagram.png "E-commerce API Diagram")
 
 ---
 
