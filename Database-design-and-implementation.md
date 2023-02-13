@@ -1,9 +1,9 @@
 # Important information for Deadline 2
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -13,6 +13,7 @@
 In this section students must design and implement the database structure (mainly the data model).
 
 In this section you must implement:
+
 <ul>
 <li>The database table structure.</li>
 <li>The data models (ORM)</li>
@@ -48,6 +49,7 @@ You can get a maximum of 5 points after completing this section. More detailed e
 # Database design and implementation
 
 ## Database design
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -77,20 +79,41 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: _The table can have the following structure_
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|                **Name**                 |    **Type**    |             **Restrictions**             |            **Description**             |      **Characteristics**      |       **Links**       |
+| :-------------------------------------: | :------------: | :--------------------------------------: | :------------------------------------: | :---------------------------: | :-------------------: |
+|          Name of the attribute          | Attribute type |      Values that the type can take       |      Description of the attribute      |     Uniquenes, default...     | keys and foreign keys |
+|                 User.id                 |      int       |           any positive number            |                                        |                               |      Primary Key      |
+|              User.username              |      str       |                any string                |                                        |                               |                       |
+|                User.role                |      str       |      "Customer", "Admin", "Seller"       |          The role of the user          |    defaults to "Customer"     |                       |
+|              User.password              |      str       |                any string                | A hashed string of the user's password |     max of 255 characters     |                       |
+|               User.email                |      str       |          any valid email string          |                                        | max of 255 characters, unique |                       |
+|               User.avatar               |      str       |        any valid url to an image         |     A url to an image of the user      |     max of 255 characters     |                       |
+|               Product.id                |      int       |           any positive number            |                                        |                               |      Primary Key      |
+|              Product.name               |      str       |                any string                |                                        |     max of 255 characters     |                       |
+|           Product.description           |      str       |                any string                |                                        |   max of 65,535 characters    |                       |
+|             Product.images              |      str       | a list of comma separated urls of images |    a list of images of the product     |   max of 65,535 characters    |                       |
+|              Product.price              |     float      |    any positive floating point number    |                                        |                               |                       |
+|             Product.user_id             |      int       |           any positive number            |                                        |                               |      Foreign Key      |
+|                Review.id                |      int       |           any positive number            |                                        |                               |      Primary Key      |
+|           Review.description            |      str       |                any string                |                                        |   max of 65,535 characters    |                       |
+|              Review.rating              |     float      |    any positive floating point number    |                                        |                               |                       |
+|            Review.product_id            |      int       |           any positive number            |                                        |                               |      Foreign Key      |
+|             Review.user_id              |      int       |           any positive number            |                                        |                               |      Foreign Key      |
+|               Category.id               |      int       |           any positive number            |                                        |                               |      Primary Key      |
+|              Category.name              |      str       |                any string                |                                        |     max of 255 characters     |                       |
+|             Category.image              |      str       |        any valid url to an image         |                                        |     max of 255 characters     |                       |
+| Products_Categories.product_category_id |      int       |           any positive number            |                                        |                               |      Primary Key      |
+|     Products_Categories.product_id      |      int       |           any positive number            |                                        |                               |      Foreign Key      |
+|     Products_Categories.category_id     |      int       |           any positive number            |                                        |                               |      Foreign Key      |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: _Do not forget to include a diagram presenting the relations_
 
----
+## ![E-commerce Database API Diagram](./db_diagram.jpg "E-commerce Database API Diagram")
 
 ## Database implementation
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -120,15 +143,16 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+:pencil2: _You do not need to write anything in this section, just complete the implementation._
 
 ---
 
-## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+## Resources allocation
+
+|           **Task**            |   **Student**   | **Estimated time** |
+| :---------------------------: | :-------------: | :----------------: |
+| Write the database attributes | Kirollos Hanna  |                    |
+|   Draw the database diagram   | Mimmi Kähkönen  |                    |
+| Write the database ORM script | Petri Kiviniemi |                    |
+|   Write the README.md file    | Samuli Koponen  |                    |
+|                               |                 |                    |
