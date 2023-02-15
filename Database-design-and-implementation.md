@@ -152,7 +152,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |           **Task**            |   **Student**   | **Estimated time** |
 | :---------------------------: | :-------------: | :----------------: |
 | Write the database attributes | Kirollos Hanna  |      2 hours       |
-|   Draw the database diagram   | Mimmi Kähkönen  |                    |
+|   Draw the database diagram   | Mimmi Kähkönen  |      1 hour        |
 | Write the database ORM script | Petri Kiviniemi |                    |
 |   Write the README.md file    | Samuli Koponen  |                    |
 |                               |                 |                    |
