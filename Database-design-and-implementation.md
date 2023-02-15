@@ -81,32 +81,32 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: _The table can have the following structure_
 
-|                **Name**                 |    **Type**    |             **Restrictions**             |            **Description**             |      **Characteristics**      |       **Links**       |
-| :-------------------------------------: | :------------: | :--------------------------------------: | :------------------------------------: | :---------------------------: | :-------------------: |
-|          Name of the attribute          | Attribute type |      Values that the type can take       |      Description of the attribute      |     Uniquenes, default...     | keys and foreign keys |
-|                 User.id                 |      int       |           any positive number            |                                        |                               |      Primary Key      |
-|              User.username              |      str       |                any string                |                                        |                               |                       |
-|                User.role                |      str       |      "Customer", "Admin", "Seller"       |          The role of the user          |    defaults to "Customer"     |                       |
-|              User.password              |      str       |                any string                | A hashed string of the user's password |     max of 255 characters     |                       |
-|               User.email                |      str       |          any valid email string          |                                        | max of 255 characters, unique |                       |
-|               User.avatar               |      str       |        any valid url to an image         |     A url to an image of the user      |     max of 255 characters     |                       |
-|               Product.id                |      int       |           any positive number            |                                        |                               |      Primary Key      |
-|              Product.name               |      str       |                any string                |                                        |     max of 255 characters     |                       |
-|           Product.description           |      str       |                any string                |                                        |   max of 65,535 characters    |                       |
-|             Product.images              |      str       | a list of comma separated urls of images |    a list of images of the product     |   max of 65,535 characters    |                       |
-|              Product.price              |     float      |    any positive floating point number    |                                        |                               |                       |
-|             Product.user_id             |      int       |           any positive number            |                                        |                               |      Foreign Key      |
-|                Review.id                |      int       |           any positive number            |                                        |                               |      Primary Key      |
-|           Review.description            |      str       |                any string                |                                        |   max of 65,535 characters    |                       |
-|              Review.rating              |     float      |    any positive floating point number    |                                        |                               |                       |
-|            Review.product_id            |      int       |           any positive number            |                                        |                               |      Foreign Key      |
-|             Review.user_id              |      int       |           any positive number            |                                        |                               |      Foreign Key      |
-|               Category.id               |      int       |           any positive number            |                                        |                               |      Primary Key      |
-|              Category.name              |      str       |                any string                |                                        |     max of 255 characters     |                       |
-|             Category.image              |      str       |        any valid url to an image         |                                        |     max of 255 characters     |                       |
-| Products_Categories.product_category_id |      int       |           any positive number            |                                        |                               |      Primary Key      |
-|     Products_Categories.product_id      |      int       |           any positive number            |                                        |                               |      Foreign Key      |
-|     Products_Categories.category_id     |      int       |           any positive number            |                                        |                               |      Foreign Key      |
+|                **Name**                 |    **Type**    |             **Restrictions**             |            **Description**             |           **Characteristics**           |       **Links**       |
+| :-------------------------------------: | :------------: | :--------------------------------------: | :------------------------------------: | :-------------------------------------: | :-------------------: |
+|          Name of the attribute          | Attribute type |      Values that the type can take       |      Description of the attribute      |          Uniquenes, default...          | keys and foreign keys |
+|                 User.id                 |      int       |           any positive number            |                                        |                 Unique                  |      Primary Key      |
+|              User.username              |      str       |                any string                |                                        |     max of 255 characters, not null     |                       |
+|                User.role                |      str       |      "Customer", "Admin", "Seller"       |          The role of the user          |    defaults to "Customer", not null     |                       |
+|              User.password              |      str       |                any string                | A hashed string of the user's password |     max of 255 characters, not null     |                       |
+|               User.email                |      str       |          any valid email string          |                                        | max of 255 characters, unique, not null |                       |
+|               User.avatar               |      str       |        any valid url to an image         |     A url to an image of the user      |     max of 255 characters, nullable     |                       |
+|               Product.id                |      int       |           any positive number            |                                        |                 Unique                  |      Primary Key      |
+|              Product.name               |      str       |                any string                |                                        |     max of 255 characters, not null     |                       |
+|           Product.description           |      str       |                any string                |                                        |   max of 65,535 characters, nullable    |                       |
+|             Product.images              |      str       | a list of comma separated urls of images |    a list of images of the product     |   max of 65,535 characters, nullable    |                       |
+|              Product.price              |     float      |    any positive floating point number    |                                        |                                         |                       |
+|             Product.user_id             |      int       |           any positive number            |                                        |                                         |      Foreign Key      |
+|                Review.id                |      int       |           any positive number            |                                        |                 Unique                  |      Primary Key      |
+|           Review.description            |      str       |                any string                |                                        |   max of 65,535 characters, nullable    |                       |
+|              Review.rating              |     float      |    any positive floating point number    |                                        |                not null                 |                       |
+|            Review.product_id            |      int       |           any positive number            |                                        |                                         |      Foreign Key      |
+|             Review.user_id              |      int       |           any positive number            |                                        |                                         |      Foreign Key      |
+|               Category.id               |      int       |           any positive number            |                                        |                 Unique                  |      Primary Key      |
+|              Category.name              |      str       |                any string                |                                        |    max of 255 characters , not null     |                       |
+|             Category.image              |      str       |        any valid url to an image         |                                        |     max of 255 characters, nullable     |                       |
+| Products_Categories.product_category_id |      int       |           any positive number            |                                        |                 Unique                  |      Primary Key      |
+|     Products_Categories.product_id      |      int       |           any positive number            |                                        |                                         |      Foreign Key      |
+|     Products_Categories.category_id     |      int       |           any positive number            |                                        |                                         |      Foreign Key      |
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
@@ -151,7 +151,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |           **Task**            |   **Student**   | **Estimated time** |
 | :---------------------------: | :-------------: | :----------------: |
-| Write the database attributes | Kirollos Hanna  |                    |
+| Write the database attributes | Kirollos Hanna  |      2 hours       |
 |   Draw the database diagram   | Mimmi Kähkönen  |                    |
 | Write the database ORM script | Petri Kiviniemi |                    |
 |   Write the README.md file    | Samuli Koponen  |                    |
