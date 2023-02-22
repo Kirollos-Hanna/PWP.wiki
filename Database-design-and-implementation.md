@@ -153,6 +153,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | :---------------------------: | :-------------: | :----------------: |
 | Write the database attributes | Kirollos Hanna  |      2 hours       |
 |   Draw the database diagram   | Mimmi Kähkönen  |      1 hour        |
-| Write the database ORM script | Petri Kiviniemi |                    |
+| Write the database ORM script | Petri Kiviniemi |      2 hours       |
 |   Write the README.md file    | Samuli Koponen  |                    |
 |                               |                 |                    |
