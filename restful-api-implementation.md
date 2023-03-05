@@ -54,11 +54,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|  Resource name       | Resource URL                        | Resource description | Supported Methods    | Implemented |
+|:-------------------: |:-----------------------------------:|:--------------------:|:--------------------:|:-----------:|
+|UserItem              |/api/users/<user:user>/              |Resource for manipulating an individual user object  |GET, PUT|             |
+|UserCollection        |/api/users/                          |Resource for manipulating a collection of user objects|GET, POST|             |
+|ProductItem           |/api/products/<product:product>/     |Resource for manipulating an individual product object|GET, PUT|             |
+|ProductCollection     |/api/products/                       |Resource for manipulating a collection of product objects|GET, POST|             |
+|ReviewItem            |/api/reviews/<review:review>/        |Resource for manipulating an individual review object|GET, PUT|             |
+|ReviewCollection      |/api/reviews/                        |Resource for manipulating a collection of product objects|GET, POST|             |
+|CategoryItem          |/api/categories/<category:category>/ |Resource for manipulating an individual category object|GET, PUT|             |
+|CategoryCollection    |/api/categories/                     |Resource for manipulating a collection of category objects|GET, POST|             |
+|DeleteAll             |/api/DROP_TABLE_ALL                  |Resource for deleting all users, products, reviews and categories|GET|       |
 ---
 
 ## Basic implementation
