@@ -56,14 +56,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource URL                        | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:--------------------:|:--------------------:|:-----------:|
-|UserItem              |/api/users/<user:user>/              |Resource for manipulating an individual user object  |GET, PUT, DELETE|**DONE**|
-|UserCollection        |/api/users/                          |Resource for manipulating a collection of user objects|GET, POST|**DONE**|
-|ProductItem           |/api/products/<product:product>/     |Resource for manipulating an individual product object|GET, PUT, DELETE|**DONE**|
-|ProductCollection     |/api/products/                       |Resource for manipulating a collection of product objects|GET, POST|**DONE**|
-|ReviewItem            |/api/reviews/<review:review>/        |Resource for manipulating an individual review object|GET, PUT, DELETE|**DONE**|
-|ReviewCollection      |/api/reviews/                        |Resource for manipulating a collection of product objects|GET, POST|**DONE**|
-|CategoryItem          |/api/categories/<category:category>/ |Resource for manipulating an individual category object|GET, PUT, DELETE|**DONE**|
-|CategoryCollection    |/api/categories/                     |Resource for manipulating a collection of category objects|GET, POST|**DONE**|
+|UserItem              |/api/users/<user:user>/              |Resource for accessing an individual user object  |GET, PUT, DELETE|**DONE**|
+|UserCollection        |/api/users/                          |Resource for accessing a collection of user objects|GET, POST|**DONE**|
+|ProductItem           |/api/products/<product:product>/     |Resource for accessing an individual product object|GET, PUT, DELETE|**DONE**|
+|ProductCollection     |/api/products/                       |Resource for accessing a collection of product objects|GET, POST|**DONE**|
+|ReviewItem            |/api/reviews/<review:review>/        |Resource for accessing an individual review object|GET, PUT, DELETE|**DONE**|
+|ReviewCollection      |/api/reviews/                        |Resource for accessing a collection of product objects|GET, POST|**DONE**|
+|CategoryItem          |/api/categories/<category:category>/ |Resource for accessing an individual category object|GET, PUT, DELETE|**DONE**|
+|CategoryCollection    |/api/categories/                     |Resource for accessing a collection of category objects|GET, POST|**DONE**|
 |DeleteAll             |/api/DROP_TABLE_ALL                  |Resource for deleting all users, products, reviews and categories|GET|**DONE**|
 ---
 
