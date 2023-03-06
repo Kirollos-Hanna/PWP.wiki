@@ -157,11 +157,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2:*Our API is designed according to the principles of Representational State Transfer (REST):*
+:pencil2: *Our API is designed according to the principles of Representational State Transfer (REST):*
 * **Addressability**:
-The API follows the REST principle of Addressability. Every resource is unique and identified by URIs. For example /products represents a collection of products and /users represents a collection of users.
-* **Uniform interface**: The API follows the REST principle of Uniform interface. The communication between the server and the client uses well-known HTTP methods. For example, GET /products retrieves a list of products.
-* **Statelessness**: The API follows the REST principle of statelessness. The server does not store any client session data on the server side. Every request sent to the server contains all information needed for the server to understand and process it. For example GET /products retrieves a list of products without any knowledge of previous requests made by the client.
+Our API follows the REST principle of Addressability. Every resource is unique and identified by URIs. For example /products represents a collection of products and /users represents a collection of users.
+* **Uniform interface**: Our API follows the REST principle of Uniform interface. This means that the communication between the client and the server uses standardized HTTP methods such as GET, POST, PUT, and DELETE. For instance, when a GET request is made to the endpoint /products, the API retrieves and returns a list of products
+* **Statelessness**: Our API follows the REST principle of statelessness. The server does not store any client session data on the server side. Every request sent to the server contains all information needed for the server to understand and process it. For example GET /products retrieves a list of products without any knowledge of previous requests made by the client.
 
 ---
 
@@ -210,7 +210,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Our JSON schemas are based on the database design described in this document: https://github.com/Kirollos-Hanna/PWP/wiki/Database-design-and-implementation#database-design*
 
 ---
 
