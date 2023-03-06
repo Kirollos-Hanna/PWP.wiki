@@ -157,7 +157,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2:
+:pencil2:*Our API is designed according to the principles of Representational State Transfer (REST):*
 * **Addressability**:
 The API follows the REST principle of Addressability. Every resource is unique and identified by URIs. For example /products represents a collection of products and /users represents a collection of users.
 * **Uniform interface**: The API follows the REST principle of Uniform interface. The communication between the server and the client uses well-known HTTP methods. For example, GET /products retrieves a list of products.
@@ -190,8 +190,11 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *URL converters are used to increase consistency, readability and uniformity in the code. The trade-off is some performance overhead, but the effect should be minimal.*
-
+:pencil2: *URL converters are used to increase consistency, readability and uniformity in the code. Using URL converters makes the code easier to maintain. The trade-off is some performance overhead, but the effect should be minimal.*
+* UserConverter is used to convert the "user" parameter to a "User"-object at API endpoint: /api/users/<user:user>/
+* ProductConverter is used to convert the "product" parameter to a "Product"-object at API endpoint: /api/products/<product:product>/
+* ReviewConverter is used to convert the "review" parameter to a "Review"-object at API endpoint: /api/reviews/<review:review>/
+* CategoryConverter is used to convert the "category" parameter to a "Category"-object at API endpoint: /api/categories/<category:category>/
 ---
 
 ### Schema Validation
