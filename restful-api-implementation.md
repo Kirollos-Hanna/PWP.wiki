@@ -244,7 +244,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Authentication using JSON Web Tokens will be designed based on this https://realpython.com/token-based-authentication-with-flask/*
 
 ---
 
