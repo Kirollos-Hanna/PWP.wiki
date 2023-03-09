@@ -227,7 +227,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Caching has been applied to all get routes manually as it provided the most flexibility in regards to updating the cache whenever any changes occured. When a post/put/delete method is called cache is also either deleted or changed to reflect the changes.
 
 ---
 
