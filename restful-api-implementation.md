@@ -56,15 +56,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource URL                        | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:--------------------:|:--------------------:|:-----------:|
-|UserItem              |/api/users/<user:user>/              |Resource for accessing an individual user object  |GET, PUT, DELETE|**DONE**|
-|UserCollection        |/api/users/                          |Resource for accessing a collection of user objects|GET, POST|**DONE**|
-|ProductItem           |/api/products/<product:product>/     |Resource for accessing an individual product object|GET, PUT, DELETE|**DONE**|
-|ProductCollection     |/api/products/                       |Resource for accessing a collection of product objects|GET, POST|**DONE**|
-|ReviewItem            |/api/reviews/<review:review>/        |Resource for accessing an individual review object|GET, PUT, DELETE|**DONE**|
-|ReviewCollection      |/api/reviews/                        |Resource for accessing a collection of product objects|GET, POST|**DONE**|
-|CategoryItem          |/api/categories/<category:category>/ |Resource for accessing an individual category object|GET, PUT, DELETE|**DONE**|
-|CategoryCollection    |/api/categories/                     |Resource for accessing a collection of category objects|GET, POST|**DONE**|
-|DeleteAll             |/api/DROP_TABLE_ALL                  |Resource for deleting all users, products, reviews and categories|GET|**DONE**|
+|UserItem              |/api/users/{user}              |Resource for accessing an individual user object, who can sell, buy and review products.  |GET, PUT, DELETE|**DONE**|
+|UserCollection        |/api/users/                          |Resource for accessing a collection of user objects, who can sell, buy and review products.|GET, POST|**DONE**|
+|ProductItem           |/api/users/{username}/products/{product}     |Resource for accessing an individual product object, which is listed by a user and can be reviewed by other users.|GET, PUT, DELETE|**DONE**|
+|ProductCollection     |/api/users/products/ OR /api/categories/products/|Resource for accessing a collection of product objects, which are listed by users and can be reviewed by other users.|GET, POST|**DONE**|
+|ReviewItem            |/api/users/{username}/reviews/{product}|Resource for accessing an individual review object, which is written by a user for a product listed by another user.|GET, PUT, DELETE|**DONE**|
+|ReviewCollection      |/api/users/reviews/                      |Resource for accessing a collection of review objects, which are written by users for products listed by other users.|GET, POST|**DONE**|
+|CategoryItem          |/api/categories/{category} |Resource for accessing an individual category object, which is used to group products.|GET, PUT, DELETE|**DONE**|
+|CategoryCollection    |/api/categories/                    |Resource for accessing a collection of category objects, which are used to group products.|GET, POST|**DONE**|
 ---
 
 ## Basic implementation
@@ -159,9 +158,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Our API is designed according to the principles of Representational State Transfer (REST):*
 * **Addressability**:
-Our API follows the REST principle of Addressability. Every resource is unique and identified by URIs. For example /products represents a collection of products and /users represents a collection of users.
-* **Uniform interface**: Our API follows the REST principle of Uniform interface. This means that the communication between the client and the server uses standardized HTTP methods such as GET, POST, PUT, and DELETE. For instance, when a GET request is made to the endpoint /products, the API retrieves and returns a list of products
-* **Statelessness**: Our API follows the REST principle of statelessness. The server does not store any client session data on the server side. Every request sent to the server contains all information needed for the server to understand and process it. For example GET /products retrieves a list of products without any knowledge of previous requests made by the client.
+Our API follows the REST principle of Addressability, meaning that each resource is uniquely identifiable by a URI. This allows the client to access and manipulate individual resources by addressing their specific URI, such as accessing the collection of products at /products or a specific user at /users/{user_id}.
+* **Uniform interface**: Our API follows the REST principle of Uniform interface, which specifies that the communication between the client and the server should be standardized and consistent. This includes using the HTTP protocol with standard HTTP methods like GET, POST, PUT, and DELETE, which the server can understand and respond to appropriately. For example, a client can use a GET request to retrieve a list of products at the /products endpoint or use a POST request to create a new product at the same endpoint.
+* **Statelessness**: Our API follows the REST principle of statelessness. The server does not store any client session data on the server side. Every request sent to the server contains all information needed for the server to understand and process it. For example, GET /products retrieves a list of products without any knowledge of previous requests made by the client.
 
 ---
 
