@@ -56,6 +56,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
+
 </bloquote>
 
 </details>
@@ -65,6 +66,7 @@ Include a state diagram of your application, with all the application states. Ea
 :pencil2: *Draw here your state machine diagram*
 
 ---
+![diagram](https://user-images.githubusercontent.com/123939490/229560806-a99d007b-9722-492a-bed0-c39df8417b0f.jpg)
 
 ## API Documentation
 
