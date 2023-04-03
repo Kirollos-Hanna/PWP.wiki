@@ -250,7 +250,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------:|:----------:|:----------------:|
-|||| 
+|Implementation|Mimmi Kähkönen|4 hours| 
 |||| 
 |||| 
 |||| 
