@@ -64,9 +64,9 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-
+![diag_updated](https://user-images.githubusercontent.com/123939490/231464295-7c79f520-d4dc-41db-b56c-452d977238c6.png)
 ---
-![diagram](https://user-images.githubusercontent.com/123939490/229560806-a99d007b-9722-492a-bed0-c39df8417b0f.jpg)
+
 
 ## API Documentation
 
@@ -74,6 +74,7 @@ Include a state diagram of your application, with all the application states. Ea
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
+
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 3 to document the API. 
