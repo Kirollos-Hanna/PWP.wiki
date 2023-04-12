@@ -102,7 +102,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>https://github.com/Kirollos-Hanna/PWP/blob/main/productsapi/doc/openapi.yaml</em>
 
 
 ---
