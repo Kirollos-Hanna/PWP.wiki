@@ -64,7 +64,7 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-![diag_updated](https://user-images.githubusercontent.com/123939490/231464295-7c79f520-d4dc-41db-b56c-452d977238c6.png)
+![di_upd](https://user-images.githubusercontent.com/123939490/231505952-2588cc8d-b18d-441a-8089-de7b1e42d051.png)
 ---
 
 
@@ -81,7 +81,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 For all resources you must cover:
 <ul>
-<li>The possible HTTP methods exposed by this resource</li>
+<li>The possible HTTP
+ methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
 <li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
 <li>The format of the HTTP request body (just for PUT/POST), providing a clear example. If necessary, comment the example.</li>
