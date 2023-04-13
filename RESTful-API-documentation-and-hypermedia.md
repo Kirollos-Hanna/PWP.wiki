@@ -129,7 +129,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Diagram, hypermedia implementation|Mimmi Kähkönen|6h| 
+|Diagram, hypermedia implementation|Mimmi Kähkönen|15h| 
 |||| 
 |||| 
 |||| 
