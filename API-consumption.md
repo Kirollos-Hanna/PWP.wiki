@@ -129,6 +129,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+
+<img width="703" alt="user_flow_ss" src="https://github.com/Kirollos-Hanna/PWP/assets/123939490/f448fb2a-5e06-41cd-9a81-5a4429de8271">
+
 ## Client implementation
 
 <details>
