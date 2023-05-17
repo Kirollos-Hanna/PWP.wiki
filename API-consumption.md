@@ -236,7 +236,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Use case diagram, GUI layout, screen workflow, partial frontend implementation|Mimmi Kähkönen|25h| 
 |||| 
 |||| 
 |||| 
