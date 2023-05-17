@@ -78,10 +78,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
-
-
-:pencil2: *Draw your diagram here including a discussion of use cases*
-
+![user_case_ss](https://github.com/Kirollos-Hanna/PWP/assets/123939490/fe9ba064-f8f4-48ee-b70f-6bdbe762027a)
 ---
 
 
@@ -100,16 +97,11 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-
-:pencil2: *Add your diagrams here*
-
----
 ![gui_1](https://user-images.githubusercontent.com/123939490/232451163-e442039d-9b41-4760-b561-863e093d5855.jpg)
 ![gui_2](https://user-images.githubusercontent.com/123939490/232451260-6d58b99f-0d07-49eb-97ea-10ab9d61af77.jpg)
 ![gui_3](https://user-images.githubusercontent.com/123939490/232451819-dc06495f-e2c0-4f7c-b5c7-b5980079348c.jpg)
 ![gui_4](https://user-images.githubusercontent.com/123939490/232451431-26d45a09-e2f5-44a5-bea7-7c716a20c571.jpg)
-
+---
 
 ### Screen workflow
 
@@ -126,12 +118,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-
-:pencil2: *Add your diagrams here*
-
-
 <img width="703" alt="user_flow_ss" src="https://github.com/Kirollos-Hanna/PWP/assets/123939490/f448fb2a-5e06-41cd-9a81-5a4429de8271">
-
+---
 ## Client implementation
 
 <details>
