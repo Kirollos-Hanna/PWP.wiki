@@ -150,10 +150,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-
+![gui_ss_1](https://github.com/Kirollos-Hanna/PWP/assets/123939490/4eb7acb4-8b52-4373-af62-97c034833e9f)
+![gui_ss2](https://github.com/Kirollos-Hanna/PWP/assets/123939490/3c1468ee-8b0e-490e-bf1d-64541f6fb10e)
 ---
+
+
+
+
 
 
 # Auxiliary Service
