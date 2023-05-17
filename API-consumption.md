@@ -59,7 +59,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client is React- based and used to interact with the API using various HTTP requests. The client is suitable for users for its simple and user-instructing interface.
 
 ---
 
@@ -236,7 +236,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Use case diagram, GUI layout, screen workflow, partial frontend implementation|Mimmi Kähkönen|25h| 
+|Client description, use case diagram, GUI layout, screen workflow, partial frontend implementation|Mimmi Kähkönen|25h| 
 |||| 
 |||| 
 |||| 
